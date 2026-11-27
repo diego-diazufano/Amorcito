@@ -1,0 +1,13 @@
+{
+  "name": "amorcito",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Álbum digital romántico de una sola página",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.8"
+  }
+}

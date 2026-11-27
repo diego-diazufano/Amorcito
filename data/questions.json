@@ -1,0 +1,115 @@
+{
+  "passingThreshold": 0.8,
+  "questions": [
+    {
+      "question": "¿Qué día empezó nuestra historia como pareja?",
+      "options": [
+        "7 de junio de 2026",
+        "7 de julio de 2026",
+        "17 de junio de 2026",
+        "27 de mayo de 2026"
+      ],
+      "correctAnswer": 0,
+      "feedback": "¡Claro que sí! El 7 de junio de 2026. Una fecha que ya es de mis favoritas."
+    },
+    {
+      "question": "¿Qué hicimos en nuestra primera cita?",
+      "options": [
+        "Fuimos al cine",
+        "Jugamos a los bolos",
+        "Fuimos a cenar",
+        "Dimos un paseo"
+      ],
+      "correctAnswer": 1,
+      "feedback": "¡Nuestra primera partida de bolos! Tenemos que repetirla."
+    },
+    {
+      "question": "¿Cómo me gusta llamarte?",
+      "options": [
+        "Princesa",
+        "Pequeña",
+        "Amor",
+        "Cariño"
+      ],
+      "correctAnswer": 2,
+      "feedback": "Mi amor. Aunque podría llamarte de mil formas bonitas."
+    },
+    {
+      "question": "¿Qué canción tiene un significado especial para nosotros?",
+      "options": [
+        "Perfect",
+        "Yo te esperaré",
+        "Colgando en tus manos",
+        "Bajo el mismo sol"
+      ],
+      "correctAnswer": 1,
+      "feedback": "¡Yo te esperaré! Es imposible escucharla y no pensar en nosotros."
+    },
+    {
+      "question": "¿Qué comida nos gusta especialmente?",
+      "options": [
+        "Italiana",
+        "Mexicana",
+        "Japonesa",
+        "China"
+      ],
+      "correctAnswer": 3,
+      "feedback": "¡La comida china! Siempre es un buen plan contigo."
+    },
+    {
+      "question": "¿Cuál es nuestro plan favorito?",
+      "options": [
+        "Ver películas en casa",
+        "Salir siempre a cenar",
+        "Viajar lejos",
+        "Cualquier cosa mientras estemos juntos"
+      ],
+      "correctAnswer": 3,
+      "feedback": "Exactamente. Lo importante nunca ha sido el plan, sino compartirlo contigo."
+    },
+    {
+      "question": "Si pudiéramos repetir nuestra primera cita, ¿qué haríamos?",
+      "options": [
+        "Jugar otra vez a los bolos",
+        "Ir al cine",
+        "Preparar una cena",
+        "Quedarnos en casa"
+      ],
+      "correctAnswer": 0,
+      "feedback": "¡Otra partida! Esta vez no pienso dejarte ganar tan fácilmente."
+    },
+    {
+      "question": "¿Qué hace especiales nuestros planes?",
+      "options": [
+        "El sitio al que vamos",
+        "Que siempre hacemos algo diferente",
+        "Que estamos juntos",
+        "Que siempre hay comida"
+      ],
+      "correctAnswer": 2,
+      "feedback": "Eso es. Contigo cualquier sitio y cualquier plan se convierten en algo especial."
+    },
+    {
+      "question": "¿Qué aventura forma parte de nuestros recuerdos juntos?",
+      "options": [
+        "Nuestro viaje a la playa",
+        "Un concierto multitudinario",
+        "Una escapada a la nieve",
+        "Una ruta en bicicleta por la montaña"
+      ],
+      "correctAnswer": 0,
+      "feedback": "¡Nuestro viaje a la playa! Otro recuerdo que me encanta guardar contigo."
+    },
+    {
+      "question": "¿Qué es lo que más importa cuando hacemos un plan?",
+      "options": [
+        "Que sea caro",
+        "Que sea original",
+        "Que dure muchas horas",
+        "Que lo compartamos juntos"
+      ],
+      "correctAnswer": 3,
+      "feedback": "¡Has acertado! Mi plan favorito siempre será estar contigo."
+    }
+  ]
+}
